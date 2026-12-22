@@ -1,0 +1,10 @@
+--- a/config.h
++++ b/config.h
+@@ -174,6 +174,7 @@
+ 	{ MODKEY,			XK_q,          killclient,             {0} },
+ 	{ MODKEY|ShiftMask,		XK_q,          spawn,                  {.v = (const char*[]){ "sysact", NULL } } },
+ 	{ MODKEY,			XK_w,          spawn,                  {.v = (const char*[]){ BROWSER, NULL } } },
++	{ MODKEY|Mod1Mask,		XK_w,          spawn,                  {.v = (const char*[]){ "browserpick", NULL } } },
+ 	{ MODKEY|ShiftMask,		XK_w,          spawn,                  {.v = (const char*[]){ TERMINAL, "-e", "nmtui", NULL } } },
+ 	{ MODKEY,			XK_e,          spawn,                  SHCMD(TERMINAL " -e neomutt ; pkill -RTMIN+12 dwmblocks; rmdir ~/.abook 2>/dev/null") },
+ 	{ MODKEY|ShiftMask,		XK_e,          spawn,                  SHCMD(TERMINAL " -e abook -C ~/.config/abook/abookrc --datafile ~/.config/abook/addressbook") },
